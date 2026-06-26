@@ -1,0 +1,52 @@
+{
+  "toolscriptVersion": "1.0.0",
+  "version": "43.0.9",
+  "pageUuid": "80bc7902-1cdf-11ef-84dd-8731e4e2d072",
+  "appTemplate": {
+    "appMaxWidth": "1600px",
+    "experimentalFeatures": {
+      "object": {
+        "sourceControlTemplateDehydration": false
+      }
+    },
+    "pageCodeFolders": {
+      "object": {
+        "refresh_lookups": {
+          "array": []
+        },
+        "is_special_order": {
+          "array": []
+        },
+        "update_sites_special_order": {
+          "array": []
+        },
+        "update_site_from_ui": {
+          "array": []
+        },
+        "steps": {
+          "array": []
+        },
+        "move_next": {
+          "array": []
+        },
+        "query_draft_update": {
+          "array": []
+        }
+      }
+    },
+    "notificationsSettings": {
+      "object": {
+        "globalQueryShowFailureToast": true,
+        "globalQueryShowSuccessToast": false,
+        "globalQueryToastDuration": 4.5
+      }
+    },
+    "isFetching": true,
+    "preloadedAppJSLinks": {
+      "array": [
+        "https://cdnjs.cloudflare.com/ajax/libs/fast-xml-parser/4.3.6/fxparser.min.js"
+      ]
+    },
+    "version": "3.334.0"
+  }
+}

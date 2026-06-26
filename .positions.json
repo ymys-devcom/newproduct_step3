@@ -1,0 +1,249 @@
+{
+  "abc_class": {
+    "container": "form_site",
+    "row": 2.6,
+    "height": 0.2,
+    "width": 12
+  },
+  "addSiteDropdown2": {
+    "container": "form_site",
+    "col": 10,
+    "height": 1,
+    "width": 2
+  },
+  "breadcrumbs1": {
+    "row": 0.4,
+    "height": 0.6,
+    "width": 12
+  },
+  "buttonGroup1": {
+    "rowGroup": "footer",
+    "subcontainer": "modalFormValidation",
+    "row": 0.4,
+    "col": 4,
+    "height": 1,
+    "width": 8
+  },
+  "buyer4": {
+    "container": "form_site",
+    "row": 1.6,
+    "height": 0.2,
+    "width": 12
+  },
+  "default_location": {
+    "container": "form_site",
+    "row": 4,
+    "height": 0.2,
+    "width": 6
+  },
+  "default_location2": {
+    "container": "form_site",
+    "row": 4.2,
+    "height": 0.2,
+    "width": 6
+  },
+  "default_location2_code": {
+    "container": "form_site",
+    "row": 4.2,
+    "col": 6,
+    "height": 0.2,
+    "width": 1
+  },
+  "default_location3": {
+    "container": "form_site",
+    "row": 4.4,
+    "height": 0.2,
+    "width": 6
+  },
+  "default_location3_code": {
+    "container": "form_site",
+    "row": 4.4,
+    "col": 6,
+    "height": 0.2,
+    "width": 1
+  },
+  "default_location_code": {
+    "container": "form_site",
+    "row": 4,
+    "col": 6,
+    "height": 0.2,
+    "width": 1
+  },
+  "delete_site_button2": {
+    "container": "form_site",
+    "col": 9,
+    "height": 1,
+    "width": 1
+  },
+  "eoq": {
+    "container": "form_site",
+    "row": 3.6,
+    "height": 0.2,
+    "width": 6
+  },
+  "formButton10": {
+    "container": "form_site",
+    "rowGroup": "footer",
+    "col": 8,
+    "height": 1,
+    "width": 4
+  },
+  "formTitle4": {
+    "container": "form_site",
+    "rowGroup": "header",
+    "height": 0.6,
+    "width": 12
+  },
+  "form_site": {
+    "container": "steppedContainer",
+    "subcontainer": "20d98",
+    "height": 1,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 0,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "is_special_order": {
+    "container": "form_site",
+    "row": 1.8,
+    "height": 0.8,
+    "width": 6
+  },
+  "link1": {
+    "row": 11.4,
+    "height": 0.6,
+    "width": 2
+  },
+  "link2": {
+    "row": 3.4,
+    "col": 10,
+    "height": 0.6,
+    "width": 2
+  },
+  "mainmenu1": {
+    "height": 0.4,
+    "width": 12
+  },
+  "max_stock": {
+    "container": "form_site",
+    "row": 3.4,
+    "height": 0.2,
+    "width": 6
+  },
+  "modalCloseButton1": {
+    "rowGroup": "header",
+    "subcontainer": "modalFormValidation",
+    "col": 9,
+    "height": 1
+  },
+  "modalTitle1": {
+    "rowGroup": "header",
+    "subcontainer": "modalFormValidation",
+    "height": 0.6,
+    "width": 9
+  },
+  "nextButton": {
+    "container": "steppedContainer",
+    "rowGroup": "footer",
+    "col": 10,
+    "height": 1,
+    "width": 2
+  },
+  "prevButton": {
+    "container": "steppedContainer",
+    "rowGroup": "footer",
+    "height": 1,
+    "width": 2
+  },
+  "product_code4": {
+    "container": "form_site",
+    "row": 1.4,
+    "height": 0.2,
+    "width": 12
+  },
+  "reorder_mode": {
+    "container": "form_site",
+    "row": 3.8,
+    "height": 0.2,
+    "width": 12
+  },
+  "reorder_threshold": {
+    "container": "form_site",
+    "row": 3.2,
+    "height": 0.2,
+    "width": 6
+  },
+  "safety_stock": {
+    "container": "form_site",
+    "row": 3,
+    "height": 0.2,
+    "width": 6
+  },
+  "site_tabs": {
+    "container": "form_site",
+    "height": 0.8,
+    "width": 4
+  },
+  "spacer1": {
+    "row": 1,
+    "height": 0.8,
+    "width": 12
+  },
+  "spacer2": {
+    "row": 4,
+    "height": 0.4,
+    "width": 12
+  },
+  "spacer3": {
+    "row": 10.6,
+    "height": 0.8,
+    "width": 12
+  },
+  "steppedContainer": {
+    "row": 4.4,
+    "height": 6.2,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 0,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "steps": {
+    "container": "steppedContainer",
+    "rowGroup": "header",
+    "row": 0.8,
+    "height": 0.8,
+    "width": 12
+  },
+  "steps2": {
+    "container": "steppedContainer",
+    "rowGroup": "header",
+    "height": 0.6,
+    "width": 12
+  },
+  "suggestion_type": {
+    "container": "form_site",
+    "row": 2.8,
+    "height": 0.2,
+    "width": 12
+  },
+  "text10": {
+    "row": 1.8,
+    "height": 0.6,
+    "width": 9
+  },
+  "text9": {
+    "subcontainer": "modalFormValidation",
+    "height": 0.6,
+    "width": 12
+  }
+}
